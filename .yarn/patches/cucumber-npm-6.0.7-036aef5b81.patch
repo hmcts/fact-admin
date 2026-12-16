@@ -1,0 +1,20 @@
+diff --git a/lib/cli/configuration_builder.js b/lib/cli/configuration_builder.js
+index d941f92c07d3d082ea37bb5fc1bd0f31706f09fe..039fd3ad6b911e895d10ed5dc2c691ecaf464e1a 100644
+--- a/lib/cli/configuration_builder.js
++++ b/lib/cli/configuration_builder.js
+@@ -17,13 +17,13 @@ var _option_splitter = _interopRequireDefault(require("./option_splitter"));
+ 
+ var _bluebird = _interopRequireWildcard(require("bluebird"));
+ 
+-var _glob = _interopRequireDefault(require("glob"));
++var _glob = require("glob");
+ 
+ function _interopRequireWildcard(obj) { if (obj && obj.__esModule) { return obj; } else { var newObj = {}; if (obj != null) { for (var key in obj) { if (Object.prototype.hasOwnProperty.call(obj, key)) { var desc = Object.defineProperty && Object.getOwnPropertyDescriptor ? Object.getOwnPropertyDescriptor(obj, key) : {}; if (desc.get || desc.set) { Object.defineProperty(newObj, key, desc); } else { newObj[key] = obj[key]; } } } } newObj.default = obj; return newObj; } }
+ 
+ function _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { default: obj }; }
+ 
+-const globP = (0, _bluebird.promisify)(_glob.default);
++const globP = _glob.glob;
+ 
+ class ConfigurationBuilder {
+   static async build(options) {

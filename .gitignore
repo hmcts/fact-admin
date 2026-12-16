@@ -30,13 +30,13 @@ coverage/
 
 /src/test/functional/user_data
 
-!.yarn/patches
 !.yarn/releases
 !.yarn/sdks
 !.yarn/versions
 
 # yarn v2
 .yarn/*
+!.yarn/patches/
 .yarn/build-state.yml
 .yarn/install-state.gz
 .pnp.*
